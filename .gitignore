@@ -1,0 +1,5 @@
+# Keep private raw reference/WhatsApp photos local only
+ref/
+Ref/
+Thumbs.db
+.DS_Store
